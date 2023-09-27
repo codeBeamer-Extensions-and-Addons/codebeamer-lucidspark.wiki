@@ -1,6 +1,7 @@
 # Migrate codebeamer-cards from Miro
 
 If you have been using [codebeamer-cards for miro](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-miro) before and would like to migrate a board full of cards to Lucid, read on to find out how to do that.  
+
 _Mind that the inverse (migrate from Lucid to Miro) is not currently supported._
 
 ## Export from Miro
@@ -18,3 +19,10 @@ Upload the previously exported `JSON` file, then click on `Import`. This will fe
 ![lucid_import](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/ed6e35a0-ed91-4542-8110-04cf5072049d)
 
 _Mind that the coordinates are absolute. If you have other elements on the board, they might not line up exactly the way you wanted._
+
+## Sample
+
+See here an example, where on the left is a Miro board which was migrated to a Lucidspark board with the above described process.
+
+![image](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/52ef2a8f-0397-40af-9247-aad6edb92c93)
+
