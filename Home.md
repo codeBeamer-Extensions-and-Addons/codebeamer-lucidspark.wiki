@@ -57,6 +57,3 @@ The cards currently only show name, description in wiki-syntax (subject for remo
 
 ![cb_lucid_import_mvp](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/2dfe6256-ec81-4af9-a46c-86212ad59c12)
 
-## Contribute
-
-Feel free to fork the repository, and extend it to your heart's delight. We're coding in Typescript with [React](https://react.dev/) & the [Lucid Extension API](https://developer.lucid.co/extension-api/#getting-started).
