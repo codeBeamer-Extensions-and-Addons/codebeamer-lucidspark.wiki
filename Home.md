@@ -55,5 +55,4 @@ Filter by selecting fields & values, optionally specifying AND/OR logic, or flat
 Though currently far from the splendor of our miro cards, a first minimal import of items as cards on a document can be done.
 The cards currently only show name, description in wiki-syntax (subject for removal), as well as assignee and estimate and can not be synched or updated.
 
-![cb_lucid_import_mvp](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/2dfe6256-ec81-4af9-a46c-86212ad59c12)
-
+![cb_lucid_import](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/782c6678-e9ce-43a4-9854-3f5cf10b2b50)
