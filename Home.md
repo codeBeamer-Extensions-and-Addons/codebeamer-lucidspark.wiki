@@ -48,11 +48,11 @@ With our first MVP however, only following features will ship:
 
 Filter by selecting fields & values, optionally specifying AND/OR logic, or flatout use a CBQL statement.
 
-![cb_lucid_filter](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/bb6815ec-359d-4540-8a7a-80b06ccec18a)
+![cb_lucid_filter](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/83122000/d5f6ef11-b71e-488f-b46f-aebabe8f3f39)
 
 **Import items as cards**
 
 Though currently far from the splendor of our miro cards, a first minimal import of items as cards on a document can be done.
 The cards currently only show name, description in wiki-syntax (subject for removal), as well as assignee and estimate and can not be synched or updated.
 
-![cb_lucid_import](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/70019423/782c6678-e9ce-43a4-9854-3f5cf10b2b50)
+![cb_lucid_import](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/83122000/cd4ded73-c72f-4810-9ffb-bc1908b6c886)
