@@ -61,3 +61,4 @@ The cards currently only show name, description in wiki-syntax (subject for remo
 **Relation & Association Visualization**
 
 Create lines between cards based on the relations and associations of the codebeamer items
+![relations](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/83122000/74b468d2-0f8d-4fba-81fe-43a84c628a23)
