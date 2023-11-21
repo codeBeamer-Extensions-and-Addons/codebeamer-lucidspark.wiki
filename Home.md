@@ -38,7 +38,6 @@ We _aim_ to bring at least the [features that _codebeamer-cards for miro_](https
 - Support self hosted codebeamer instances
 - Powerful item filter, supporting CBQL statements
 - Editing planning-relevant item attributes on-board
-- Visualize relations between items
 
 ### Released
 
@@ -57,3 +56,8 @@ Though currently far from the splendor of our miro cards, a first minimal import
 The cards currently only show name, description in wiki-syntax (subject for removal), as well as assignee and estimate and can not be synched or updated.
 
 ![cb_lucid_import](https://github.com/codeBeamer-Extensions-and-Addons/codebeamer-lucidspark/assets/83122000/d58c7129-e5ca-496e-8639-57303dbaec2b)
+
+
+**Relation & Association Visualization**
+
+Create lines between cards based on the relations and associations of the codebeamer items
